@@ -3,3 +3,62 @@ __pycache__/
 *.pyc
 mlartifacts/
 mlflow.db
+.venv-*/
+.prefect-*/
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.key
+*.pem
+/models/*.pkl
+/tp11-projet/app_mobile/src/config.js
+/tp11-projet/app_fraude/lib/config.dart
+
+# Secrets et configurations locales
+**/.env
+**/.env.*
+!**/.env.example
+**/server.key
+**/client.key
+
+# Certificats locaux TP10
+/tp10-api/certs/
+
+# Bases de données locales
+**/*.sqlite3
+**/*.db
+
+# Environnements Python
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.py[cod]
+
+# Applications mobiles
+**/.expo/
+**/.dart_tool/
+**/build/
+**/ios/Flutter/ephemeral/
+**/android/local.properties
+**/.idea/workspace.xml
+
+# Fichiers temporaires
+.DS_Store
+Thumbs.db
+
+# Node.js
+**/node_modules/
+
+# Fichiers compilés et caches
+**/build/
+**/.cache/
+**/*.dill
+**/*.dill.track.dill
+
+# Expo
+**/.expo/
+
+# Flutter
+**/.dart_tool/
